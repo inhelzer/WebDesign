@@ -103,3 +103,17 @@ Gpt Pages
 https://wood-car-studio-25.inhelzer.chatgpt.site/
 <br>
 
+## מגמות הלימוד — קמפוס פרס חולון
+
+פלטפורמה
+GitHub Pages
+<br>
+כתובת אתר מפורסם
+https://inhelzer.github.io/megamot_peres/
+<br>
+רפוזיטורי ניהול האתר
+https://github.com/inhelzer/megamot_peres
+<br>
+תיקייה דרייב
+https://drive.google.com/drive/folders/1_uVMZ4dMwLVTT1PEQ-dYpmXSrHmN3zeG
+<br>
