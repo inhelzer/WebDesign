@@ -103,8 +103,7 @@ Gpt Pages
 https://wood-car-studio-25.inhelzer.chatgpt.site/
 <br>
 
-## מגמות הלימוד — קמפוס פרס חולון
-
+## Megamot Limud - Campus Peres
 פלטפורמה
 GitHub Pages
 <br>
